@@ -3,25 +3,25 @@
 class Haest < Formula
   desc "haest, the command line agent"
   homepage "https://github.com/haest-werk/haest#readme"
-  version "0.11.0"
+  version "0.11.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/haest-werk/haest/releases/download/v0.11.0/haest-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "7d5f4d803c78c88ffb7db3e2cd1040f372e7c15d2deb23923171112783aae2d9"
+      url "https://github.com/haest-werk/haest/releases/download/v0.11.1/haest-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "f25cfc3b31c21d74264dbf52b22ebc0fec7b50089147882c74890fe558751437"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/haest-werk/haest/releases/download/v0.11.0/haest-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "491ab9e4b3d8ce99a9465be58883c536fc0ea8744293aee7f9a77350f7c34b61"
+      url "https://github.com/haest-werk/haest/releases/download/v0.11.1/haest-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "97798c2c49a4d22511a795207152f50b0a4fa7b86a19037abc56e9d8a66d17cb"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/haest-werk/haest/releases/download/v0.11.0/haest-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "50da4cc0bd7f4ab24b3ca7d9b20fdfb55da0c6fab12658d1213ea7a48ff3b79d"
+      url "https://github.com/haest-werk/haest/releases/download/v0.11.1/haest-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "3560c1102ffc52dd968a14f94d68def4e37cb1903e44a025da940758635674df"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/haest-werk/haest/releases/download/v0.11.0/haest-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "b7904a6cb42716213b662b5b4c422ee28239211ba7c3cd96beb0d77cd1915a07"
+      url "https://github.com/haest-werk/haest/releases/download/v0.11.1/haest-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "837e9e5c70453c3ac986d70ecc4f70a1c3a66f27341c87302b3a5aaa75b494a0"
     end
   end
   license "MIT"
